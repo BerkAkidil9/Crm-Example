@@ -1,6 +1,6 @@
 asgiref==3.8.1
 crispy-tailwind==1.0.3
-Django==5.2.18
+Django==5.2.20
 django-crispy-forms==2.3
 django-phonenumber-field==8.0.0
 phonenumbers==8.13.50
